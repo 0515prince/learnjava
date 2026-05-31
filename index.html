@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilingual Learning Hub - Java & English Interview Prep</title>
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Premium Header & Glass Navigation -->
+  <header>
+    <div class="nav-container">
+      <div class="logo" id="logo-trigger">
+        🚀 Bilingual Hub <span>Java & English</span>
+      </div>
+      <nav class="nav-tabs">
+        <button class="tab-btn active" data-tab="dashboard-hub">🏠 Dashboard</button>
+        <button class="tab-btn" data-tab="java-hub">☕ Java Coding</button>
+        <button class="tab-btn" data-tab="english-hub">🗣️ English Grammar</button>
+        <button class="tab-btn" data-tab="interview-hub">💼 Interview Prep</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Shell -->
+  <main>
+    
+    <!-- 1. DASHBOARD HUB SECTION -->
+    <section id="dashboard-hub" class="section active">
+      <div class="dashboard-grid">
+        <div class="welcome-card">
+          <div class="welcome-card-content">
+            <h1>स्वागत है! <span>Welcome to your Dream Preparation!</span></h1>
+            <p>आज से आपका कोडिंग और इंग्लिश का सफर शुरू हो रहा है। हमने सबसे मुश्किल कॉन्सेप्ट्स को सबसे आसान तरीके से समझाने के लिए यह वेबसाइट बनाई है। चलिए शुरुआत करते हैं!</p>
+            
+            <div class="stat-badges">
+              <div class="stat-badge">
+                <span class="icon">☕</span>
+                <div>
+                  <h3 id="java-prog-txt">0%</h3>
+                  <p>Java Progress</p>
+                </div>
+              </div>
+              <div class="stat-badge">
+                <span class="icon">🗣️</span>
+                <div>
+                  <h3 id="eng-prog-txt">0%</h3>
+                  <p>English Progress</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-sidebar">
+          <div class="sidebar-box">
+            <h3>🔥 Study Streak</h3>
+            <div class="streak-counter">
+              <span class="flame">⚡</span>
+              <div class="streak-text">
+                <h4 id="streak-days">1 Day</h4>
+                <p>Keep the momentum going!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-portal-cards">
+        <div class="portal-card java-card" onclick="switchTab('java-hub')">
+          <div>
+            <h2>☕ Java Programming</h2>
+            <p>Bilkul zero (scratch) se seekhein variable, decisions, loops, Collections framework aur Spring Boot simple analogies ke sath.</p>
+          </div>
+          <button class="portal-btn">Learn Java ➔</button>
+        </div>
+
+        <div class="portal-card english-card" onclick="switchTab('english-hub')">
+          <div>
+            <h2>🗣️ English & Grammar</h2>
+            <p>English ka skeleton (basic structures), active/passive voice, interview vocabulary aur special HR email builders.</p>
+          </div>
+          <button class="portal-btn">Learn English ➔</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. JAVA ROADMAP HUB SECTION -->
+    <section id="java-hub" class="section java-hub-active">
+      <div class="roadmap-container">
+        
+        <!-- Left Node Tree Roadmap -->
+        <div class="roadmap-panel">
+          <h3>🛣️ Java Milestone Roadmap</h3>
+          <div class="roadmap-tree" id="java-nodes-container">
+            <!-- Dynamic Nodes will inject here -->
+          </div>
+        </div>
+
+        <!-- Right Learning Display -->
+        <div class="lesson-display-panel" id="java-display">
+          <div class="lesson-header">
+            <h2>Select a Milestone</h2>
+            <p>Roadmap se kisi bhi module ko choose karein aur seekhna shuru karein!</p>
+          </div>
+          <div class="welcome-box-inner" style="text-align: center; padding: 3rem 0;">
+            <span style="font-size: 5rem;">☕</span>
+            <p style="color: var(--text-muted); margin-top: 1rem;">Har ek module me clear explanations, Hindi/English analogies, aur interactive code/quizzes hain.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. ENGLISH ROADMAP HUB SECTION -->
+    <section id="english-hub" class="section english-hub-active">
+      <div class="roadmap-container">
+        
+        <!-- Left Node Tree Roadmap -->
+        <div class="roadmap-panel">
+          <h3>🛣️ Grammar Milestone Roadmap</h3>
+          <div class="roadmap-tree" id="english-nodes-container">
+            <!-- Dynamic Nodes will inject here -->
+          </div>
+        </div>
+
+        <!-- Right Learning Display -->
+        <div class="lesson-display-panel" id="english-display">
+          <div class="lesson-header">
+            <h2>Select a Milestone</h2>
+            <p>Apna Grammar level strong karne ke liye left panel se lesson choose karein!</p>
+          </div>
+          <div class="welcome-box-inner" style="text-align: center; padding: 3rem 0;">
+            <span style="font-size: 5rem;">🗣️</span>
+            <p style="color: var(--text-muted); margin-top: 1rem;">Grammar, Timeline structures, common interview mistakes aur special vocabulary flashcards.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. INTERVIEW WORKSPACE SECTION (EXPANDED FOR HR COACH & EMAIL HUB) -->
+    <section id="interview-hub" class="section">
+      
+      <!-- Subtabs Navigation for Interview Hub -->
+      <div class="nav-tabs" style="margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; justify-content: center;">
+        <button class="tab-btn active" id="btn-subtab-speech" onclick="switchInterviewSubtab('speech')">📝 Self-Introduction Builder</button>
+        <button class="tab-btn" id="btn-subtab-hr" onclick="switchInterviewSubtab('hr')">🗣️ HR Questions Coach</button>
+        <button class="tab-btn" id="btn-subtab-emails" onclick="switchInterviewSubtab('emails')">✉️ Recruiter Email Hub</button>
+      </div>
+
+      <!-- A. SELF-INTRODUCTION BUILDER SUBTAB -->
+      <div id="subtab-speech" class="interview-split-grid subtab-content active">
+        <!-- Form Fields Panel -->
+        <div class="interview-form-panel">
+          <h3>📝 Interactive Self-Introduction Formulator</h3>
+          <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">
+            Neeche diye gaye inputs ko fill kijiye. Right side par aapka real-time professional "Self-Introduction" taiyar ho jayega jo aap kisi bhi interview me bol sakte hain!
+          </p>
+
+          <div class="form-group">
+            <label for="cv-name">Aapka Naam (Full Name)</label>
+            <input type="text" id="cv-name" placeholder="Ex: Rahul Kumar" value="Rahul Kumar">
+          </div>
+
+          <div class="form-group">
+            <label for="cv-city">Aapka Sheher (City/State)</label>
+            <input type="text" id="cv-city" placeholder="Ex: New Delhi, Delhi" value="New Delhi">
+          </div>
+
+          <div class="form-group">
+            <label for="cv-education">Education / Degree</label>
+            <input type="text" id="cv-education" placeholder="Ex: BCA / B.Tech / BSc Graduate" value="B.Tech Graduate">
+          </div>
+
+          <div class="form-group">
+            <label for="cv-college">College / University Name</label>
+            <input type="text" id="cv-college" placeholder="Ex: Delhi University" value="Delhi University">
+          </div>
+
+          <div class="form-group">
+            <label for="cv-skills">Primary Skill (Main computer language)</label>
+            <input type="text" id="cv-skills" placeholder="Ex: Java Basics, HTML and CSS" value="Java Basics, HTML and CSS">
+          </div>
+
+          <div class="form-group">
+            <label for="cv-goal">Life/Career Goal (Future target)</label>
+            <input type="text" id="cv-goal" placeholder="Ex: join a reputed IT company as a Software Engineer" value="join a reputed IT company as a Software Engineer">
+          </div>
+        </div>
+
+        <!-- Real-Time CV Preview Panel -->
+        <div class="preview-cv-panel">
+          <h3>💼 Live Interview Speech Card</h3>
+          
+          <div class="cv-card">
+            <div class="cv-speech-bubble" id="introduction-speech">
+              "Hello, Good Morning Sir/Ma'am. First of all, thank you for giving me this opportunity to introduce myself. <br><br>
+              My name is <span id="lbl-name">Rahul Kumar</span>, and I am from <span id="lbl-city">New Delhi</span>.<br><br>
+              Talking about my education, I completed my <strong>B.Tech Graduate</strong> from <strong>Delhi University</strong>.<br><br>
+              Currently, I have been working on building my technical foundation. I have learned <strong>Java Basics, HTML and CSS</strong>, and I am passionate about applying my logic to solve real-world problems.<br><br>
+              My short term goal is to <span>join a reputed IT company as a Software Engineer</span>, where I can continuously grow and contribute my skills to the team's success.<br><br>
+              That is all about me. Thank you very much again!"
+            </div>
+          </div>
+
+          <button class="copy-btn" id="copy-speech-btn">📋 Copy Introduction Text</button>
+          <button class="copy-btn" id="speak-speech-btn" style="background: rgba(255, 255, 255, 0.05); border: 1px solid var(--accent-lang-light); margin-left: 0.5rem;">🔊 Listen (सुनें)</button>
+          <p id="copy-notify" style="color: var(--success); font-size: 0.9rem; margin-top: 0.5rem; display: none; font-weight: 700; text-align: center;">✓ Speech text copied successfully! Ab aap ise copy karke practice kar sakte hain.</p>
+        </div>
+      </div>
+
+      <!-- B. HR INTERVIEW COACH SUBTAB -->
+      <div id="subtab-hr" class="interview-split-grid subtab-content" style="display: none;">
+        <div class="interview-form-panel">
+          <h3>🗣️ HR Questions Coach (कठिन सवालों के आसान जवाब)</h3>
+          <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">
+            इंटरव्यू में टेक्निकल राउंड्स के बाद HR राउंड होता है, जिसमें आपकी पर्सनालिटी, गोल्स और टीमवर्क क्षमताओं को चेक किया जाता है। किसी भी सवाल को सिलेक्ट कीजिए और उसका बेहतरीन रिस्पॉन्स देखिए!
+          </p>
+
+          <div class="form-group">
+            <label for="hr-question-select">Select HR Question (सवाल चुनें):</label>
+            <select id="hr-question-select" style="width: 100%; background: rgba(0,0,0,0.25); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 0.8rem 1rem; color: #fff; outline: none;">
+              <!-- Dynamic options loaded via JS -->
+            </select>
+          </div>
+
+          <div class="quiz-explanation-box success-accent" id="hr-explanation-box" style="margin-top: 2rem;">
+            <!-- Explanation populated via JS -->
+          </div>
+        </div>
+
+        <div class="preview-cv-panel">
+          <h3>🗣️ Professional Response Template</h3>
+          <div class="cv-card">
+            <div class="cv-speech-bubble" id="hr-response-speech" style="font-style: italic;">
+              <!-- Response text loaded via JS -->
+            </div>
+          </div>
+          <button class="copy-btn" id="copy-hr-btn">📋 Copy Response Text</button>
+          <button class="copy-btn" id="speak-hr-btn" style="background: rgba(255, 255, 255, 0.05); border: 1px solid var(--accent-lang-light); margin-left: 0.5rem;">🔊 Listen (सुनें)</button>
+          <p id="copy-hr-notify" style="color: var(--success); font-size: 0.9rem; margin-top: 0.5rem; display: none; font-weight: 700; text-align: center;">✓ Response text copied successfully!</p>
+        </div>
+      </div>
+
+      <!-- C. PROFESSIONAL RECRUITER EMAIL SUBTAB -->
+      <div id="subtab-emails" class="interview-split-grid subtab-content" style="display: none;">
+        <div class="interview-form-panel">
+          <h3>✉️ Recruiter Email Hub (नौकरी पाने के प्रोफेशनल ईमेल)</h3>
+          <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">
+            HR मैनेजर्स और टेक्निकल लीड्स को ईमेल्स लिखते समय गलती करने से बचें। तैयार प्रोफेशनल ड्राफ्ट्स में से चुनें और उसे कस्टमाइज़ करके भेजें।
+          </p>
+
+          <div class="form-group">
+            <label for="email-template-select">Select Email Type (ईमेल का प्रकार):</label>
+            <select id="email-template-select" style="width: 100%; background: rgba(0,0,0,0.25); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 0.8rem 1rem; color: #fff; outline: none;">
+              <!-- Dynamic options loaded via JS -->
+            </select>
+          </div>
+
+          <div class="analogy-box alert-yellow" style="margin-top: 1.5rem;">
+            <strong>💡 Professional Email Rule:</strong> Email ka subject line hamesha simple aur clear rakhein (Jaise humne likha hai). Bhejne se pehle square bracket [...] me likhi apni personal information change karna na bhulein!
+          </div>
+        </div>
+
+        <div class="preview-cv-panel">
+          <h3>✉️ Email Draft Box</h3>
+          <div class="cv-card" style="font-family: monospace; white-space: pre-wrap; font-size: 0.9rem;" id="email-body-box">
+            <!-- Email body populated via JS -->
+          </div>
+          <button class="copy-btn" id="copy-email-btn">📋 Copy Complete Email Draft</button>
+          <p id="copy-email-notify" style="color: var(--success); font-size: 0.9rem; margin-top: 0.5rem; display: none; font-weight: 700; text-align: center;">✓ Email template copied successfully!</p>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Dynamic Content JavaScripts -->
+  <script src="lessons_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
